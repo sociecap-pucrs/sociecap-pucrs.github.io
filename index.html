@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Processo seletivo SOCIECAP | PUCRS F&amp;A</title>
+<meta name="claude:search" content="Página de inscrição do processo seletivo de uma equipe acadêmica de competições de Direito Societário. Traz a apresentação da equipe, o cronograma base e uma ficha de candidatura curta em três etapas. Visual escuro, tipografia Montserrat fina e detalhes em azul e laranja.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@200;300;400;600;700&display=swap">
+<style>
+html, body { margin: 0; background: #000000; }
+
+/* Layout: página inteira em preto, capa tipográfica em Montserrat fina, seções separadas por filetes, ficha em coluna única */
+:root {
+  --bg: #000000;
+  --surface: #0d0d0d;
+  --surface2: #141414;
+  --fg: #f5f5f5;
+  --muted: #9b9b9b;
+  --line: #262626;
+  --line-strong: #4a4a4a;
+  --blue: #88cff5;
+  --orange: #ee7928;
+  --error: #ff8f80;
+  --ok: #8fe0a8;
+  --display: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.65; }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.bar { display: block; width: 72px; height: 6px; background: linear-gradient(90deg, var(--blue) 50%, var(--orange) 50%); }
+
+.cover { margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 3.5rem); padding-bottom: 4rem; border-bottom: 1px solid var(--line); background: radial-gradient(120% 80% at 85% -10%, #151a1d 0%, #000 60%); }
+.eyebrow { font-family: var(--display); font-weight: 300; letter-spacing: .34em; text-transform: uppercase; font-size: .78rem; color: var(--muted); margin: 1.6rem 0 1rem; }
+.cover h1 { font-family: var(--display); font-weight: 200; text-transform: uppercase; letter-spacing: .06em; font-size: clamp(2.6rem, 11vw, 5.4rem); line-height: .98; margin: 0 0 1.6rem; }
+.cover h1 b { font-weight: 700; }
+.cover .sub { font-family: var(--display); font-weight: 300; text-transform: uppercase; letter-spacing: .16em; font-size: clamp(.82rem, 2.6vw, 1rem); line-height: 1.8; max-width: 38rem; margin: 0 0 2.2rem; color: #dcdcdc; text-wrap: balance; }
+.facts { display: flex; gap: .8rem 2.2rem; flex-wrap: wrap; border-top: 1px solid var(--line-strong); padding-top: 1.2rem; margin: 0; }
+.facts div { min-width: 0; }
+.facts dt { font-family: var(--display); font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: .2rem 0 0; font-family: var(--display); font-weight: 600; font-size: 1.05rem; }
+.cta { display: inline-flex; align-items: center; margin-top: 2.2rem; font-family: var(--display); font-weight: 600; letter-spacing: .18em; text-transform: uppercase; font-size: .8rem; color: #000; background: var(--blue); padding: 1rem 1.8rem; text-decoration: none; min-height: 48px; }
+.cta:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+section.txt { padding-block: 3.2rem; border-bottom: 1px solid var(--line); }
+h2 { font-family: var(--display); font-weight: 300; text-transform: uppercase; letter-spacing: .14em; font-size: clamp(1.25rem, 4.6vw, 1.7rem); line-height: 1.25; margin: 0 0 1.4rem; text-wrap: balance; }
+h2 b { font-weight: 700; }
+section.txt p { max-width: 64ch; margin: 0 0 1rem; color: #e2e2e2; }
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 1.8rem; }
+.pillars div { background: var(--surface); padding: 1.2rem 1.2rem 1.3rem; min-width: 0; }
+.pillars h3 { font-family: var(--display); font-weight: 600; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; margin: 0 0 .5rem; color: var(--blue); }
+.pillars p { margin: 0; font-size: .93rem; color: #cfcfcf; }
+
+.timeline { list-style: none; margin: 1.8rem 0 0; padding: 0; border-left: 1px solid var(--line-strong); }
+.timeline li { position: relative; padding: 0 0 1.7rem 1.6rem; }
+.timeline li::before { content: ""; position: absolute; left: -6px; top: .55rem; width: 11px; height: 11px; background: var(--bg); border: 2px solid var(--blue); }
+.timeline .when { font-family: var(--display); font-weight: 600; letter-spacing: .08em; font-size: 1.05rem; }
+.timeline .what { margin: .15rem 0 0; color: #cfcfcf; font-size: .95rem; }
+.note { font-size: .88rem; color: var(--muted); max-width: 64ch; }
+
+#ficha-sec { padding-block: 3.2rem 4rem; }
+fieldset { border: 0; padding: 0; margin: 0 0 2.6rem; min-width: 0; }
+legend { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .18em; font-size: .8rem; padding: 0 0 .7rem; width: 100%; border-bottom: 1px solid var(--line-strong); margin-bottom: 1.3rem; color: var(--blue); display: flex; justify-content: space-between; gap: 1rem; }
+legend span { color: var(--muted); font-weight: 400; letter-spacing: .1em; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.2rem; }
+.field { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
+.field.full { grid-column: 1 / -1; }
+label, .lbl { font-weight: 600; font-size: .9rem; letter-spacing: .01em; }
+.hint { font-size: .84rem; color: var(--muted); margin: 0; }
+.req { color: var(--orange); }
+.opc { color: var(--muted); font-weight: 400; font-size: .82rem; }
+input[type=text], input[type=email], input[type=tel], input[type=url], select, textarea {
+  font: inherit; color: var(--fg); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 0; padding: .75rem .85rem; width: 100%; min-height: 48px; -webkit-appearance: none; appearance: none;
+}
+select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 2.4rem; }
+textarea { min-height: 130px; resize: vertical; }
+::placeholder { color: #6d6d6d; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+.opts { display: flex; flex-direction: column; gap: .5rem; }
+.opt { display: flex; gap: .7rem; align-items: flex-start; cursor: pointer; padding: .65rem .8rem; border: 1px solid var(--line-strong); background: var(--surface); }
+.opt input { margin-top: .25rem; width: 18px; height: 18px; accent-color: var(--orange); flex: none; }
+.opt span { min-width: 0; font-weight: 400; }
+.opt:has(input:checked) { border-color: var(--blue); background: var(--surface2); }
+.opt:has(input:focus-visible) { outline: 2px solid var(--blue); outline-offset: 1px; }
+.err { color: var(--error); font-size: .84rem; margin: 0; }
+.err:empty { display: none; }
+.field.bad input, .field.bad select, .field.bad textarea { border-color: var(--error); }
+.submit-row { display: flex; flex-direction: column; gap: .8rem; align-items: flex-start; border-top: 1px solid var(--line-strong); padding-top: 1.8rem; }
+button.primary { font-family: var(--display); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; font-size: .82rem; background: var(--blue); color: #000; border: 0; padding: 1.05rem 2.2rem; min-height: 52px; cursor: pointer; border-radius: 0; }
+button.primary:disabled { opacity: .55; cursor: progress; }
+button.primary:focus-visible, button.ghost:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+button.ghost { font-family: var(--display); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .76rem; background: transparent; color: var(--fg); border: 1px solid var(--fg); padding: .85rem 1.4rem; min-height: 48px; cursor: pointer; border-radius: 0; }
+
+.done { padding-block: 1rem; }
+.done h2 { margin-top: 1.4rem; }
+.status { padding: .9rem 1.1rem; border: 1px solid var(--line-strong); background: var(--surface); margin: 1.2rem 0; max-width: 64ch; }
+.status.ok { border-color: var(--ok); }
+pre.copy { white-space: pre-wrap; word-break: break-word; background: var(--surface); border: 1px solid var(--line-strong); padding: 1rem; font-family: var(--body); font-size: .88rem; max-height: 340px; overflow: auto; margin: 1rem 0; color: #dcdcdc; }
+.actions { display: flex; gap: .9rem; flex-wrap: wrap; align-items: center; }
+
+footer { border-top: 1px solid var(--line); padding-block: 2rem 2.6rem; color: var(--muted); }
+footer .name { font-family: var(--display); letter-spacing: .24em; text-transform: uppercase; font-size: .72rem; color: #cfcfcf; margin: 0; display: flex; align-items: center; gap: .9rem; }
+footer .name i { display: inline-block; width: 36px; height: 5px; background: linear-gradient(90deg, var(--blue) 50%, var(--orange) 50%); }
+@media (max-width: 580px) { .grid { grid-template-columns: 1fr; } .cover { padding-bottom: 3rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="wrap">
+    <span class="bar" aria-hidden="true"></span>
+    <p class="eyebrow">Equipe de Direito Societário e F&amp;A da PUCRS</p>
+    <h1>Processo<br><b>seletivo</b><br>SOCIECAP</h1>
+    <p class="sub">II Competição Brasileira de Direito Societário e Mercado de Capitais</p>
+    <dl class="facts">
+      <div><dt>Inscrições até</dt><dd>10 de janeiro de 2027</dd></div>
+      <div><dt>Primeiro encontro</dt><dd>13 de janeiro de 2027</dd></div>
+      <div><dt>Ficha</dt><dd>Cerca de 3 minutos</dd></div>
+    </dl>
+    <a class="cta" href="#ficha-sec">Quero me candidatar</a>
+  </div>
+</header>
+
+<section class="txt">
+  <div class="wrap">
+    <h2>A <b>equipe</b></h2>
+    <p>A Equipe de Direito Societário e F&amp;A da PUCRS é um grupo acadêmico dedicado a competições de Direito Societário, com atuação em Fusões e Aquisições e em Mercado de Capitais. O trabalho combina estudo aprofundado, redação de peças, análise de casos complexos e sustentação oral perante bancas de profissionais do mercado.</p>
+    <p>Em 18 de outubro de 2026, a equipe sagrou-se campeã da I Competição Brasileira de M&amp;A, promovida pela CM&amp;A, pela USP, pelo Mattos Filho e pelo BTG Pactual. A SOCIECAP é o próximo passo dessa trajetória, e o grupo está sendo formado para ela.</p>
+    <div class="pillars">
+      <div><h3>Estudo</h3><p>Leitura de doutrina, contratos e precedentes aplicados ao caso da competição.</p></div>
+      <div><h3>Redação</h3><p>Elaboração e revisão coletiva de peças escritas, com rigor técnico e cuidado com a linguagem.</p></div>
+      <div><h3>Oralidade</h3><p>Simulações de sustentação oral, com debate e retorno após cada treino.</p></div>
+    </div>
+    <p class="note" style="margin-top:1.6rem">Os encontros são combinados com o grupo e se ajustam às fases da competição e à agenda de cada integrante.</p>
+  </div>
+</section>
+
+<section class="txt">
+  <div class="wrap">
+    <h2>Cronograma <b>base</b></h2>
+    <ol class="timeline">
+      <li><div class="when">Até 10/01/2027</div><p class="what">Recebimento das candidaturas e conclusão da seleção.</p></li>
+      <li><div class="when">13/01/2027</div><p class="what">Primeiro encontro da equipe e início dos treinos.</p></li>
+      <li><div class="when">25/01/2027</div><p class="what">Divulgação da primeira parte do caso, que abre a competição.</p></li>
+      <li><div class="when">16 a 20/02 e 27 e 28/02</div><p class="what">1ª etapa, Consultoria Jurídica. Entrega escrita da Legal Opinion e reuniões de consultoria.</p></li>
+      <li><div class="when">13, 14, 20 e 21/03</div><p class="what">2ª etapa, Negociação. Duas sessões de negociação, em duas datas cada.</p></li>
+      <li><div class="when">13 a 15/05/2027</div><p class="what">Fase eliminatória, Arbitragem, na FGV Direito Rio. Rodadas orais e encerramento, para as equipes classificadas.</p></li>
+    </ol>
+    <p class="note">Cronograma base. Os detalhes de cada etapa serão repassados aos selecionados durante a preparação.</p>
+  </div>
+</section>
+
+<section id="ficha-sec">
+  <div class="wrap">
+    <div id="formArea">
+      <h2>Ficha de <b>candidatura</b></h2>
+      <p class="note" style="margin-bottom:2rem">A seleção é exclusiva para alunos de Direito da PUCRS. Os campos obrigatórios estão marcados com <span class="req">*</span>.</p>
+
+      <form id="ficha" novalidate>
+        <fieldset>
+          <legend>Identificação <span>1 de 3</span></legend>
+          <div class="grid">
+            <div class="field full" data-f="nome"><label for="nome">Nome completo <span class="req">*</span></label>
+              <input type="text" id="nome" name="nome" autocomplete="name"><p class="err" role="alert"></p></div>
+            <div class="field" data-f="email"><label for="email">E-mail <span class="req">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" inputmode="email"><p class="err" role="alert"></p></div>
+            <div class="field" data-f="whatsapp"><label for="whatsapp">WhatsApp com DDD <span class="req">*</span></label>
+              <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(51) 90000-0000"><p class="err" role="alert"></p></div>
+            <div class="field full"><label for="linkedin">LinkedIn <span class="opc">(opcional)</span></label>
+              <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Formação <span>2 de 3</span></legend>
+          <div class="grid">
+            <div class="field" data-f="semestre"><label for="semestre">Semestre atual <span class="req">*</span></label>
+              <select id="semestre" name="semestre">
+                <option value="">Selecione</option>
+                <option>1º ao 4º semestre</option><option>5º semestre</option><option>6º semestre</option><option>7º semestre</option>
+                <option>8º semestre</option><option>9º semestre</option><option>10º semestre</option><option>Graduado(a)</option>
+                <option>Pós-graduação</option>
+              </select><p class="err" role="alert"></p></div>
+            <div class="field"><label for="previsao">Previsão de conclusão</label>
+              <input type="text" id="previsao" name="previsao" placeholder="Ex.: 12/2028"></div>
+            <div class="field full"><span class="lbl">Disciplinas já cursadas</span>
+              <div class="opts">
+                <label class="opt"><input type="checkbox" name="disciplinas" value="Resolução de conflitos"><span>Resolução de conflitos</span></label>
+                <label class="opt"><input type="checkbox" name="disciplinas" value="Direito Societário"><span>Direito Societário</span></label>
+                <label class="opt"><input type="checkbox" name="disciplinas" value="Direito Civil: Contratos"><span>Direito Civil: Contratos</span></label>
+                <label class="opt"><input type="checkbox" name="disciplinas" value="Direito Civil: Obrigações"><span>Direito Civil: Obrigações</span></label>
+                <label class="opt"><input type="checkbox" name="disciplinas" value="Ainda não cursei nenhuma"><span>Ainda não cursei nenhuma</span></label>
+              </div></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Disponibilidade e declaração <span>3 de 3</span></legend>
+          <div class="grid">
+            <div class="field full" data-f="noite"><label for="noite">Disponibilidade para treinos em horários variáveis <span class="req">*</span></label>
+              <select id="noite" name="noite">
+                <option value="">Selecione</option>
+                <option>Tenho disponibilidade, inclusive à noite e aos fins de semana</option>
+                <option>Tenho disponibilidade parcial, com restrições que informarei abaixo</option>
+              </select><p class="err" role="alert"></p></div>
+            <div class="field full" data-f="rio"><label for="rio">Disponibilidade para estar no Rio de Janeiro de 13 a 15 de maio de 2027 <span class="req">*</span></label>
+              <select id="rio" name="rio">
+                <option value="">Selecione</option>
+                <option>Tenho disponibilidade para as datas</option>
+                <option>Tenho disponibilidade parcial</option>
+                <option>Não tenho disponibilidade</option>
+              </select>
+              <p class="hint">Esta pergunta não diz respeito necessariamente à disponibilidade financeira. A equipe pode receber verba de patrocínio, mas não há garantia nem compromisso nesse sentido.</p><p class="err" role="alert"></p></div>
+            <div class="field"><label for="encontros">Encontros presenciais em Porto Alegre</label>
+              <select id="encontros" name="encontros">
+                <option value="">Selecione</option>
+                <option>Consigo comparecer com regularidade</option><option>Consigo comparecer eventualmente</option><option>Prefiro encontros online</option>
+              </select></div>
+            <div class="field full"><label for="conflitos">Compromissos já previstos para 2027</label>
+              <textarea id="conflitos" name="conflitos" placeholder="Intercâmbio, estágio com horário fixo, trabalho de conclusão de curso, viagens, entre outros."></textarea></div>
+            <div class="field full"><label for="obs">Observações</label>
+              <textarea id="obs" name="obs"></textarea></div>
+            <div class="field full" data-f="lgpd">
+              <label class="opt"><input type="checkbox" id="lgpd" name="lgpd"><span>Declaro que as informações prestadas são verdadeiras e autorizo o tratamento dos meus dados exclusivamente para a seleção e a organização da equipe, nos termos da Lei Geral de Proteção de Dados. <span class="req">*</span></span></label>
+              <p class="err" role="alert"></p></div>
+          </div>
+        </fieldset>
+
+        <div class="submit-row">
+          <button class="primary" type="submit" id="enviar">Enviar candidatura</button>
+          <p class="hint">As inscrições se encerram em 10 de janeiro de 2027.</p>
+        </div>
+      </form>
+    </div>
+
+    <div id="doneArea" class="done" hidden aria-live="polite">
+      <span class="bar" aria-hidden="true"></span>
+      <h2>Candidatura <b>preparada</b></h2>
+      <div id="statusBox" class="status"></div>
+      <p id="doneText"></p>
+      <pre class="copy" id="resumo"></pre>
+      <div class="actions">
+        <button class="ghost" type="button" id="copiar">Copiar respostas</button>
+        <span class="hint" id="copiarMsg" role="status"></span>
+      </div>
+      <p class="hint" style="margin-top:1.4rem">Para corrigir alguma informação, recarregue a página e preencha novamente.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="name"><i aria-hidden="true"></i>PUCRS F&amp;A</p>
+  </div>
+</footer>
+
+<script>
+var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxn4HVoC6vb_ZNw-Ank9PRTH7tB4ga80IbRcEUd8XiVnzXet5206JSjPihgCx5c2sPULQ/exec';
+(function () {
+  var form = document.getElementById('ficha');
+  var enviar = document.getElementById('enviar');
+  var formArea = document.getElementById('formArea');
+  var doneArea = document.getElementById('doneArea');
+  var statusBox = document.getElementById('statusBox');
+  var doneText = document.getElementById('doneText');
+  var resumoEl = document.getElementById('resumo');
+  var copiarBtn = document.getElementById('copiar');
+  var copiarMsg = document.getElementById('copiarMsg');
+  var submitted = false;
+
+  function val(id) { return (document.getElementById(id).value || '').trim(); }
+  function checks(name) {
+    return Array.prototype.map.call(form.querySelectorAll('input[name="' + name + '"]:checked'), function (i) { return i.value; });
+  }
+
+  function setErr(key, msg) {
+    var f = form.querySelector('[data-f="' + key + '"]');
+    if (!f) return;
+    f.classList.toggle('bad', !!msg);
+    f.querySelector('.err').textContent = msg || '';
+  }
+
+  function validate() {
+    var first = null;
+    function check(key, cond, msg) {
+      setErr(key, cond ? '' : msg);
+      if (!cond && !first) first = form.querySelector('[data-f="' + key + '"]');
+    }
+    check('nome', val('nome').split(/\s+/).length >= 2, 'Informe nome e sobrenome.');
+    check('email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email')), 'Informe um e-mail válido.');
+    check('whatsapp', val('whatsapp').replace(/\D/g, '').length >= 10, 'Informe o número com DDD.');
+    check('semestre', val('semestre') !== '', 'Selecione o semestre.');
+    check('noite', val('noite') !== '', 'Selecione a sua disponibilidade.');
+    check('rio', val('rio') !== '', 'Selecione a sua disponibilidade.');
+    check('lgpd', document.getElementById('lgpd').checked, 'A declaração é necessária para enviar.');
+    if (first) {
+      first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var inp = first.querySelector('input, select, textarea');
+      if (inp) inp.focus({ preventScroll: true });
+    }
+    return !first;
+  }
+
+  // Mantém as mesmas chaves da versão anterior (vazias) para não desalinhar as colunas da planilha.
+  function coletar() {
+    return {
+      nome: val('nome'), email: val('email'), whatsapp: val('whatsapp'),
+      linkedin: val('linkedin'),
+      semestre: val('semestre'), previsao: val('previsao'),
+      disciplinas: checks('disciplinas'),
+      competicoes: '', estagio: '', funcao: '', curriculo: '', carta: '',
+      rio: val('rio'), noite: val('noite'), encontros: val('encontros'), conflitos: val('conflitos'), observacoes: val('obs'),
+      lgpd: true, enviadoEm: new Date().toISOString()
+    };
+  }
+
+  function texto(d) {
+    function l(r, v) { return r + ': ' + (Array.isArray(v) ? (v.join(', ') || '-') : (v || '-')); }
+    return [
+      'CANDIDATURA SOCIECAP | PUCRS F&A',
+      l('Nome', d.nome), l('E-mail', d.email), l('WhatsApp', d.whatsapp),
+      l('LinkedIn', d.linkedin),
+      l('Semestre', d.semestre), l('Previsão de conclusão', d.previsao),
+      l('Disciplinas cursadas', d.disciplinas),
+      l('Treinos em horários variáveis', d.noite), l('Disponibilidade no Rio, 13 a 15/05', d.rio), l('Encontros presenciais', d.encontros), l('Compromissos em 2027', d.conflitos), l('Observações', d.observacoes),
+      'Declaração e autorização LGPD: sim'
+    ].join('\n');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (submitted || !validate()) return;
+    submitted = true;
+    enviar.disabled = true;
+    enviar.textContent = 'Enviando';
+    var dados = coletar();
+    var resumo = texto(dados);
+
+    var salvar = new Promise(function (res) {
+      var pronto = false;
+      var t = setTimeout(function () { if (!pronto) { pronto = true; res(false); } }, 25000);
+      function terminar(valor) {
+        if (pronto) return;
+        pronto = true;
+        clearTimeout(t);
+        res(valor);
+      }
+      try {
+        fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(dados)
+        })
+          .then(function (r) { return r.text(); })
+          .then(function (txt) {
+            var ok = false;
+            try { ok = !!JSON.parse(txt).ok; } catch (e) { ok = false; }
+            terminar(ok);
+          })
+          .catch(function () { terminar(false); });
+      } catch (err) { terminar(false); }
+    });
+
+    salvar.then(function (ok) {
+      formArea.hidden = true;
+      doneArea.hidden = false;
+      resumoEl.textContent = resumo;
+      if (ok) {
+        statusBox.className = 'status ok';
+        statusBox.textContent = 'Sua candidatura foi registrada.';
+        doneText.textContent = 'Obrigado, ' + dados.nome.split(/\s+/)[0] + '. A equipe entrará em contato pelos dados informados até a conclusão da seleção, em 10 de janeiro de 2027. Abaixo está uma cópia das suas respostas, para o seu arquivo.';
+      } else {
+        statusBox.className = 'status';
+        statusBox.textContent = 'Não foi possível registrar a candidatura automaticamente neste acesso.';
+        doneText.textContent = 'Copie as respostas abaixo e envie ao orientador por WhatsApp ou e-mail, até 10 de janeiro de 2027, para concluir a candidatura.';
+      }
+      doneArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  copiarBtn.addEventListener('click', function () {
+    var t = resumoEl.textContent;
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(resumoEl);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      copiarMsg.textContent = 'Texto selecionado. Use a função copiar do aparelho.';
+    }
+    try {
+      navigator.clipboard.writeText(t).then(function () { copiarMsg.textContent = 'Copiado.'; }, fallback);
+    } catch (err) { fallback(); }
+  });
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
